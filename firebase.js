@@ -22,27 +22,13 @@ from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 
 const firebaseConfig = {
-
-
-    apiKey: "COLOQUE_SUA_API_KEY",
-
-    authDomain:
-    "SEU_PROJETO.firebaseapp.com",
-
-    projectId:
-    "SEU_PROJECT_ID",
-
-    storageBucket:
-    "SEU_BUCKET.appspot.com",
-
-    messagingSenderId:
-    "SEU_MESSAGING_ID",
-
-    appId:
-    "SEU_APP_ID"
-
-
-};
+    apiKey: "AIzaSyDT9yXAxJwIapmNfsqpa8aIxAVE_dFkUyI",
+    authDomain: "controle-veiculos-7dfbb.firebaseapp.com",
+    projectId: "controle-veiculos-7dfbb",
+    storageBucket: "controle-veiculos-7dfbb.firebasestorage.app",
+    messagingSenderId: "438728166285",
+    appId: "1:438728166285:web:c9f1302ca4ec2c63bb0bc4"
+  };
 
 
 
